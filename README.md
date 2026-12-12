@@ -1,8 +1,8 @@
 # Session Expired — The One-Line Version That Hurts
 
-![Bounty](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)
-![Rank](https://make.fun/badge/savanastigmata-sys/session-expired-one-liner/rank.svg)
-![Reward](https://make.fun/badge/savanastigmata-sys/session-expired-one-liner/reward.svg)
+[![make.fun · u-azazex-your-session-has-expired-the-one-line-6bbcc24e](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/savanastigmata-sys/session-expired-one-liner/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/savanastigmata-sys/session-expired-one-liner/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
 A tiny program that writes one line — at most 199 characters — rewriting
 the dreaded "your session has expired, please log in again" notice as
